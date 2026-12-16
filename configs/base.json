@@ -1,0 +1,11 @@
+{
+  "lr": 0.0001,
+  "rank": 16,
+  "dropout": 0.05,
+  "epochs": 5,
+  "micro": 2,
+  "accum": 4,
+  "seed": 42,
+  "public_copies": 3,
+  "revision": "main"
+}
